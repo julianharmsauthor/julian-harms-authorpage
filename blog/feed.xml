@@ -6,9 +6,18 @@
     <atom:link href="https://julianharms.com/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Books, writing, worldbuilding, and works in progress from Julian Harms.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 22 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 GMT</lastBuildDate>
 
     <!-- New posts go at the top, newest first. -->
+    <item>
+      <title>Beginnings</title>
+      <link>https://julianharms.com/blog/beginnings/</link>
+      <guid isPermaLink="true">https://julianharms.com/blog/beginnings/</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Writing</category>
+      <description>Before I ever started writing, when I was young, I told myself stories.</description>
+      <enclosure url="https://julianharms.com/images/blog/beginnings-cover.jpg" length="54057" type="image/jpeg" />
+    </item>
     <item>
       <title>Reading order Shattered World</title>
       <link>https://julianharms.com/blog/reading-order-shattered-world/</link>
