@@ -6,9 +6,18 @@
     <atom:link href="https://julianharms.com/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Books, writing, worldbuilding, and works in progress from Julian Harms.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 GMT</lastBuildDate>
 
     <!-- New posts go at the top, newest first. -->
+    <item>
+      <title>In the Middle of the Night</title>
+      <link>https://julianharms.com/blog/in-the-middle-of-the-night/</link>
+      <guid isPermaLink="true">https://julianharms.com/blog/in-the-middle-of-the-night/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Writing</category>
+      <description>Lately I find that I often wake up in the middle of the night, and after trying to go back to sleep for an hour or so I’ll get out my phone and read, but eventually I come to the page to write or at least make notes on my current WIP (work-in-progress).</description>
+      <enclosure url="https://julianharms.com/images/blog/in-the-middle-of-the-night-cover.jpg" length="61885" type="image/jpeg" />
+    </item>
     <item>
       <title>Beginnings</title>
       <link>https://julianharms.com/blog/beginnings/</link>

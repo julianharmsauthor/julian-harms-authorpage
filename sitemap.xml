@@ -81,7 +81,7 @@
   </url>
   <url>
     <loc>https://julianharms.com/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -123,6 +123,16 @@
     <image:image>
       <image:loc>https://julianharms.com/images/blog/beginnings-cover.webp</image:loc>
       <image:title>Beginnings</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://julianharms.com/blog/in-the-middle-of-the-night/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://julianharms.com/images/blog/in-the-middle-of-the-night-cover.webp</image:loc>
+      <image:title>In the Middle of the Night</image:title>
     </image:image>
   </url>
 </urlset>
