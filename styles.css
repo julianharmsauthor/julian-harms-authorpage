@@ -993,3 +993,27 @@ main {
 .page-social .social-icon:focus-visible {
   color: var(--ink);
 }
+
+/* ---------- Series links on book pages ---------- */
+
+.series-nav {
+  padding: 0 0 80px;
+}
+
+.series-nav .reading-order {
+  margin-bottom: 0;
+}
+
+.reading-order li.is-current {
+  outline: 3px solid var(--stamp);
+  outline-offset: 4px;
+}
+
+/* Links inside blog posts */
+.post-body a {
+  border-bottom: 1px solid currentColor;
+}
+
+.post-body a:hover {
+  color: var(--stamp);
+}

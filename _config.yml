@@ -1,0 +1,6 @@
+# GitHub Pages builds this site with Jekyll. Keep behind-the-scenes files
+# (AI notes, readme) in the repo but off the public site.
+exclude:
+  - README.md
+  - AI_REPROMPT.md
+  - ai_context/
